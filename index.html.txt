@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>Maa Narmada Flex</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body style="margin:0; font-family:Arial, sans-serif; background:#f2f2f2;">
+
+  <div style="background:#2c3e50; color:white; padding:20px; text-align:center;">
+    <h1>🙏 माँ नर्मदा फ्लेक्स 🙏</h1>
+    <p>Flex Printing & Design Shop</p>
+  </div>
+
+  <div style="padding:20px; text-align:center;">
+    <h2>Welcome</h2>
+    <p>यह हमारी Flex Printing Shop की वेबसाइट है</p>
+
+    <div style="margin-top:30px;">
+      <h3>हमारी सेवाएँ</h3>
+      <p>✔️ Flex Printing</p>
+      <p>✔️ Banner & Poster</p>
+      <p>✔️ Visiting Card</p>
+      <p>✔️ Hoarding</p>
+    </div>
+
+    <div style="margin-top:40px;">
+      <h3>Contact</h3>
+      <p>📞 Mobile: 6264411653 8821991313</p>
+      <p>📍 Address: Your City UDAIPURA</p>
+    </div>
+  </div>
+
+  <div style="background:#2c3e50; color:white; text-align:center; padding:10px; margin-top:40px;">
+    <p>© 2026 Maa Narmada Flex</p>
+  </div>
+
+</body>
+</html>
